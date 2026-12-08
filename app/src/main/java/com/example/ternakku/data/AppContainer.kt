@@ -17,7 +17,7 @@ interface AppContainer {
 }
 
 class DefaultAppContainer(context: Context) : AppContainer {
-    private val baseUrl = "http://10.0.2.2:3000/api/v1/"
+    private val baseUrl = "http://localhost:3000/api/v1/"
 
     override val tokenManager: TokenManager by lazy {
         TokenManager(context)
