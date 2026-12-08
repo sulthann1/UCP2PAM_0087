@@ -41,7 +41,7 @@ fun LoginScreen(
         verticalArrangement = Arrangement.Center,
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
-        Text("TernakKU", style = MaterialTheme.typography.headlineLarge)
+        Text("TernakKu", style = MaterialTheme.typography.headlineLarge)
         Text("Masuk untuk mengelola katalog ternak", style = MaterialTheme.typography.bodyMedium)
         Spacer(Modifier.height(24.dp))
 
@@ -99,7 +99,7 @@ fun RegisterScreen(
         verticalArrangement = Arrangement.Center,
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
-        Text("Daftar Akun TernakKU", style = MaterialTheme.typography.headlineMedium)
+        Text("Daftar Akun TernakKu", style = MaterialTheme.typography.headlineMedium)
         Spacer(Modifier.height(20.dp))
 
         OutlinedTextField(

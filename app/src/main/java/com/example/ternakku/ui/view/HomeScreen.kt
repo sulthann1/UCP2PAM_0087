@@ -52,7 +52,7 @@ fun HomeScreen(
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text("TernakKU (${viewModel.currentUsername})") },
+                title = { Text("TernakKu (${viewModel.currentUsername})") },
                 actions = {
                     IconButton(onClick = { viewModel.loadHewan() }) {
                         Icon(Icons.Default.Refresh, contentDescription = "Muat ulang")
